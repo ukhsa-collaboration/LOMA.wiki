@@ -3,8 +3,6 @@
 
 ---
 
-<br/>
-
 LOMA is a Nextflow pipeline designed to comprehensively assess metagenomic samples sequenced using the Oxford Nanopore (long-read) platform.
 
 The pipeline has two primary approaches to analysis:<br/>
