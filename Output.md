@@ -5,9 +5,9 @@
 ## Output folder structure <a name="Structure"></a>
 LOMA will output files per-metric/tool as well as a series of summary reports. Outputs can be found in the directory specified by the '--outdir' parameter (default: 'results'). Results are separated by RUN_ID, then SAMPLE_ID and finally by approach and metric. A summary of the folder structure can be found below. 
 ### Output folder structure overview
-<p align="center">
-![loma_file_structure](https://github.com/ukhsa-collaboration/LOMA/blob/main/docs/images/loma_file_structure.png) <a name="output"></a>
-</p>
+
+
+![docs_images_loma_file_structure](https://github.com/ukhsa-collaboration/LOMA/blob/main/docs/images/loma_file_structure.png)
 
 ## Summary HTML reports <a name="Summary"></a>
 A series of HTML summary reports can be found in the 'summary' directory, these cover the major areas of interest when sequencing metagenomic samples and should assist in assessing saequencing data quality, sample composition and perform various types of *in silico* phenotyping.
