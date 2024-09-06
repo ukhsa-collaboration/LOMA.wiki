@@ -13,7 +13,7 @@ LOMA will output files per-metric/tool as well as a series of summary reports. O
 A series of HTML summary reports can be found in the 'summary' directory, these cover the major areas of interest when sequencing metagenomic samples and should assist in assessing saequencing data quality, sample composition and perform various types of *in silico* phenotyping.
 
 
-#### **<SAMPLE_ID>.<RUN_ID>.summary_report.html** ([`example report`]())
+**<SAMPLE_ID>.<RUN_ID>.summary_report.html**
 - Simiplified summary detailing all major metrics/results of interest, for an overall sample summary. These results include:
   - Quality Control
     - Read quality information (pre- and post-quality control)
@@ -40,21 +40,21 @@ A series of HTML summary reports can be found in the 'summary' directory, these 
   - _Listeria monocytogenes_ Typing (bins)
     - Performs analysis specific to _Listeria monocytogenes_
 
-#### **<SAMPLE_ID>.<RUN_ID>.readqc_report.html** ([`example report`]())
+**<SAMPLE_ID>.<RUN_ID>.readqc_report.html**
 - Read quality metrics, pre- and post- quality control.
 
-#### **<SAMPLE_ID>.<RUN_ID>.taxonomy_report.html** ([`example report`]())
+**<SAMPLE_ID>.<RUN_ID>.taxonomy_report.html**
 - Read-based taxonomic abundance for Kraken2, Centrifuger and/or Sylph (depending on which tools were used), including both:
   - Assignments rates per taxonomic rank
   - Species abundance estimates
 
-####  **<SAMPLE_ID>.<RUN_ID>.amr_report.html** ([`example report`]())
+**<SAMPLE_ID>.<RUN_ID>.amr_report.html**
 - Results of AMR typing tools (ABRicate, AMRFinderPlus, ResFinder and RGI)
 - Reported per-tool in two formats:
   - Summary report - All identified AMR genes/drug-classes per-bin.
   - Detailed report - All identified AMR genes, listed per-gene/drug-class/mutation.
 
-#### **<SAMPLE_ID>.<RUN_ID>.summary_binning_report.html** ([`example report`]())
+**<SAMPLE_ID>.<RUN_ID>.summary_binning_report.html**
 - Summary of binning results, including:
   - Binning summary - Interactive summary plots of all contigs/bins, including taxonomic assignments, bin and contig quality
   - Binning statistics - Table of quality metrics reported per-bin
