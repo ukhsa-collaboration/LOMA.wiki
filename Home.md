@@ -1,4 +1,9 @@
-![docs_images_loma_logo](https://github.com/ukhsa-collaboration/LOMA/blob/main/docs/images/loma_logo.png)
+
+<img src="https://github.com/ukhsa-collaboration/LOMA/blob/main/docs/images/loma_logo.png" width=40% height=40%>
+
+---
+
+<br/>
 LOMA is a Nextflow pipeline designed to comprehensively assess metagenomic samples sequenced using the Oxford Nanopore (long-read) platform.
 
 The pipeline has two primary approaches to analysis:
